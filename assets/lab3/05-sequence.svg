@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1940" height="1460" viewBox="0 0 1940 1460">
+  <title>Последовательность проверки и допуска</title>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path fill="#243858" d="M0 0L7 4L0 8Z"/></marker>
+    <style>
+      text {paint-order:stroke;stroke:white;stroke-width:4px;font:22px Arial,sans-serif; text-anchor:middle; fill:#152944}
+      .title {font-size:38px; font-weight:bold; text-anchor:start}
+      .caption {text-anchor:start; fill:#455e79}
+      .name {font-size:25px; font-weight:bold}
+      .flow {fill:none;stroke:#243858;stroke-width:3;marker-end:url(#arrow)}
+      .reply {stroke-dasharray:13 8}
+    </style>
+  </defs>
+  <rect width="1940" height="1460" fill="white"/>
+  <text class="title" x="55" y="70">UML — последовательность проверки и допуска</text>
+  <text class="caption" x="55" y="110">Результаты относятся к версии кода и идентификатору образа (digest)</text>
+  <g fill="#e9f2fc" stroke="#58779b" stroke-width="2">
+    <rect x="40" y="150" width="300" height="100" rx="14"/>
+    <rect x="400" y="150" width="320" height="100" rx="14"/>
+    <rect x="800" y="150" width="320" height="100" rx="14"/>
+    <rect x="1180" y="150" width="320" height="100" rx="14"/>
+    <rect x="1560" y="150" width="340" height="100" rx="14"/>
+  </g>
+  <text class="name" x="190" y="191">CI/CD</text><text x="190" y="232">Внешняя система</text>
+  <text class="name" x="560" y="191">API платформы</text><text x="560" y="232">Python</text>
+  <text class="name" x="960" y="191">Исполнители</text><text x="960" y="232">Адаптеры и задания</text>
+  <text class="name" x="1340" y="191">Тестовая среда</text><text x="1340" y="232">Цели и анализаторы</text>
+  <text class="name" x="1730" y="191">Данные и политики</text><text x="1730" y="232">Метаданные</text>
+  <path d="M190 250V1320 M560 250V1320 M960 250V1320 M1340 250V1320 M1730 250V1320" fill="none" stroke="#819bb6" stroke-width="2" stroke-dasharray="14 8"/>
+  <text x="375" y="300">1. Версия кода и digest</text><path class="flow" d="M190 315H560"/>
+  <text x="1145" y="375">2. Сохранить запуск и идентификаторы</text><path class="flow" d="M560 390H1730"/>
+  <text x="760" y="450">3. Запустить проверки</text><path class="flow" d="M560 465H960"/>
+  <text x="1150" y="525">4. Анализ цели и артефактов</text><path class="flow" d="M960 540H1340"/>
+  <text x="1150" y="600">5. Результаты и статусы</text><path class="flow reply" d="M1340 615H960"/>
+  <text x="760" y="675">6. Нормализованные результаты</text><path class="flow reply" d="M960 690H560"/>
+  <text x="1145" y="750">7. Сохранить результаты без значений секретов</text><path class="flow" d="M560 765H1730"/>
+  <text x="375" y="825">8. Запрос допуска по digest</text><path class="flow" d="M190 840H560"/>
+  <text x="1145" y="900">9. Получить результаты проверок и версию политики</text><path class="flow" d="M560 915H1730"/>
+  <text x="1145" y="975">10. Результаты и политика</text><path class="flow reply" d="M1730 990H560"/>
+  <rect x="48" y="1020" width="1844" height="306" stroke="#58779b" stroke-width="2" fill="none"/>
+  <path d="M48 1173H1892" stroke="#58779b" stroke-width="2" stroke-dasharray="10 5"/>
+  <rect x="48" y="1020" width="102" height="48" stroke="#58779b" stroke-width="2" fill="#f1f5f9"/>
+  <text class="name" x="99" y="1053">alt</text>
+  <text class="caption" x="215" y="1062">[Все обязательные проверки завершены, условия политики выполнены]</text>
+  <text x="375" y="1125">11а. Разрешить выпуск</text><path class="flow reply" d="M560 1140H190"/>
+  <text class="caption" x="215" y="1215">[Ошибка проверки, отсутствие результата или нарушение политики]</text>
+  <text x="375" y="1277">11б. Заблокировать выпуск</text><path class="flow reply" d="M560 1292H190"/>
+  <text class="caption" x="60" y="1390">Допуск действует только для проверенного образа. Контроль кластера выполняется отдельно.</text>
+</svg>

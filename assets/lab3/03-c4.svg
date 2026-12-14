@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1480" viewBox="0 0 1920 1480">
+  <title>Контейнеры платформы и внешние системы</title>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="4" orient="auto"><path fill="#243858" d="M0 0L8 4L0 8Z"/></marker>
+    <style>
+      text {font: 23px Arial,sans-serif; text-anchor:middle; fill:#152944}
+      .title {font-size:38px; font-weight:bold; text-anchor:start}
+      .caption {font-size:23px; text-anchor:start; fill:#455e79}
+      .name {font-size:26px; font-weight:bold}
+      .component {fill:#e9f2fc; stroke:#58779b; stroke-width:2}
+      .external {fill:#f1f5f9; stroke:#58779b; stroke-width:2}
+      .flow {fill:none;stroke:#243858;stroke-width:3;marker-end:url(#arrow)}
+      .label {font-size:20px;fill:#375577}
+    </style>
+  </defs>
+  <rect width="1920" height="1480" fill="white"/>
+  <text class="title" x="60" y="72">C4 — контейнеры платформы и внешние системы</text>
+  <text class="caption" x="60" y="114">Проектная архитектура первой версии платформы</text>
+  <rect x="60" y="310" width="1800" height="792" rx="22" fill="#f7fbff" stroke="#2262ad" stroke-width="3"/>
+  <text class="caption" x="355" y="351">ГРАНИЦА ПЛАТФОРМЫ</text>
+  <g class="external">
+    <rect x="85" y="155" width="400" height="105" rx="14"/>
+    <rect x="555" y="155" width="410" height="105" rx="14"/>
+    <rect x="1270" y="155" width="520" height="105" rx="14"/>
+    <rect x="290" y="1220" width="440" height="122" rx="14"/>
+    <rect x="805" y="1220" width="430" height="122" rx="14"/>
+    <rect x="1330" y="1220" width="470" height="122" rx="14"/>
+  </g>
+  <text class="name" x="285" y="197">Пользователи</text>
+  <text x="285" y="234">Разработчик и специалист ИБ</text>
+  <text class="name" x="760" y="197">CI/CD</text>
+  <text x="760" y="234">Сборка и развёртывание</text>
+  <text class="name" x="1530" y="197">Репозиторий и реестр</text>
+  <text x="1530" y="234">Код, зависимости и образы</text>
+  <g class="component">
+    <rect x="100" y="400" width="370" height="152" rx="14"/>
+    <rect x="675" y="400" width="445" height="152" rx="14"/>
+    <rect x="1290" y="400" width="510" height="152" rx="14"/>
+    <rect x="100" y="685" width="370" height="146" rx="14"/>
+    <rect x="675" y="685" width="445" height="146" rx="14"/>
+    <rect x="1290" y="685" width="510" height="146" rx="14"/>
+    <rect x="675" y="925" width="445" height="130" rx="14"/>
+  </g>
+  <text class="name" x="285" y="455">Веб-интерфейс</text>
+  <text x="285" y="514">React / Expo Web</text>
+  <text class="name" x="898" y="450">API и оркестрация</text>
+  <text x="898" y="491">Python. Авторизация, запуск</text>
+  <text x="898" y="521">проверок и выдача результатов</text>
+  <text class="name" x="1545" y="450">Изолированные исполнители</text>
+  <text x="1545" y="491">Анализ кода, зависимостей, секретов,</text>
+  <text x="1545" y="521">образов и IaC, DAST, IAST и фаззинг</text>
+  <text class="name" x="285" y="740">Политики и допуск</text>
+  <text x="285" y="791">Правила выпуска артефакта</text>
+  <text class="name" x="898" y="735">Хранилище метаданных</text>
+  <text x="898" y="775">Запуски, находки, решения и аудит</text>
+  <text x="898" y="805">без значений секретов</text>
+  <text class="name" x="1545" y="740">Интеграция секретов</text>
+  <text x="1545" y="791">Права и операции через Vault</text>
+  <text class="name" x="898" y="975">Контроль кластера</text>
+  <text x="898" y="1020">Наблюдение за событиями</text>
+  <text class="name" x="510" y="1270">Kubernetes-кластер</text>
+  <text x="510" y="1310">Микросервисы и политики</text>
+  <text class="name" x="1020" y="1270">Тестовая среда</text>
+  <text x="1020" y="1310">DAST, IAST и фаззинг</text>
+  <text class="name" x="1565" y="1270">HashiCorp Vault</text>
+  <text x="1565" y="1310">Хранилище и политики доступа</text>
+  <g class="flow">
+    <path d="M285 260V400"/><path d="M760 260V360H898V400"/><path d="M1530 260V400"/>
+    <path d="M470 470H675"/><path d="M1120 470H1290"/>
+    <path d="M675 497H530V758H470"/><path d="M675 525H610V990H675"/>
+    <path d="M898 552V685"/><path d="M1120 508H1170V758H1290"/>
+    <path d="M1520 552V608H1260V1150H1020V1220"/>
+    <path d="M1565 831V1220"/><path d="M805 1055V1150H510V1220"/>
+    <path d="M730 1281H765V1410H1285V1281H1330"/>
+  </g>
+  <g class="label">
+    <text x="572" y="454">HTTPS</text><text x="1205" y="454">Задания</text>
+    <text x="990" y="621">Метаданные</text><text x="1505" y="1140">Доступ</text>
+    <text x="645" y="1137">Наблюдение</text><text x="1140" y="1137">Испытания</text>
+    <text x="1020" y="1392">Получение секретов по правам сервиса</text>
+  </g>
+</svg>
